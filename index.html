@@ -28,9 +28,8 @@ header{position:sticky;top:0;z-index:10}.wrap.section{scroll-margin-top:100px}.n
 .hero-family-photo{display:block;width:auto;height:100%;max-width:100%;object-fit:contain;object-position:center;border-radius:5px;box-shadow:0 10px 28px #263b3440}
 @media(max-width:570px){.hero-inner{grid-template-columns:1fr}.hero-photo{height:auto;padding:16px 22px 22px}.hero-family-photo{width:100%;height:auto;max-width:none;object-fit:contain}.hero-copy{padding:31px 25px 28px}}
 /* DamsanFam main copy and family community board. */
-.hero h1{font-size:clamp(36px,4.5vw,60px);line-height:1.2;letter-spacing:-.055em;word-break:keep-all;margin-bottom:22px}
-.hero .hero-quote{font-size:clamp(15px,1.8vw,22px);font-weight:650;line-height:1.8;color:#486557;max-width:430px;word-break:keep-all;margin:0 0 28px}
-.hero-quote::before{content:"";display:block;width:39px;height:2px;background:#779782;margin:0 0 15px}
+.hero .hero-label{font-size:clamp(14px,1.5vw,18px);font-weight:700;letter-spacing:.015em;line-height:1.5;color:#567160;margin:0 0 15px}
+.hero h1{font-size:clamp(30px,3.7vw,52px);line-height:1.27;letter-spacing:-.055em;word-break:keep-all;margin:0 0 28px}
 .nav a{white-space:nowrap}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 .board-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:5px 0 18px}
@@ -41,7 +40,7 @@ header{position:sticky;top:0;z-index:10}.wrap.section{scroll-margin-top:100px}.n
 .board-row{width:100%;background:white;color:var(--ink);padding:16px 15px;text-align:left;border-bottom:1px solid var(--line)}
 .board-row:hover{background:#f1f5ef}.board-list-title{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.board-list-author,.board-list-date{font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.board-detail-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.board-actions{display:flex;justify-content:flex-end;align-items:center;gap:7px;flex-wrap:wrap}
 .board-post-detail{padding:20px 0 26px;border-top:2px solid var(--green);border-bottom:1px solid var(--line)}.board-post-detail h3{font-size:clamp(23px,3vw,32px);line-height:1.4;letter-spacing:-.04em;overflow-wrap:anywhere;margin-bottom:8px}.board-meta{font-size:13px;color:var(--muted)}.board-body{padding-top:19px;border-top:1px solid var(--line);margin-top:20px;min-height:100px;font-size:16px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}.comment-section{padding-top:24px}.comment-section h3{font-size:19px}.comment-list{margin:14px 0 20px}.comment-item{padding:15px 0;border-bottom:1px solid var(--line)}.comment-author{font-size:14px;font-weight:750}.comment-date{color:var(--muted);font-size:12px}.comment-head{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}.comment-content{white-space:pre-wrap;overflow-wrap:anywhere;padding-top:9px;color:var(--ink);font-size:14px}.comment-form{background:var(--paper);padding:15px;border-radius:12px}.comment-form textarea{min-height:85px}.comment-form .board-actions{margin-top:10px}.board-dialog{width:min(660px,94vw)}.board-dialog textarea{min-height:210px}
-@media(max-width:640px){.board-list-head,.board-row{grid-template-columns:minmax(0,1fr) 75px;gap:8px;padding:12px 9px}.board-list-head span:last-child,.board-list-date{display:none}.board-list-title{font-size:14px}.board-list-author{font-size:12px}.board-toolbar{gap:8px}.board-search{max-width:none;min-width:180px}.board-toolbar .button{padding:8px 10px}.board-body{font-size:15px}.hero h1{font-size:36px;line-height:1.25}.hero .hero-quote{font-size:16px}}
+@media(max-width:640px){.board-list-head,.board-row{grid-template-columns:minmax(0,1fr) 75px;gap:8px;padding:12px 9px}.board-list-head span:last-child,.board-list-date{display:none}.board-list-title{font-size:14px}.board-list-author{font-size:12px}.board-toolbar{gap:8px}.board-search{max-width:none;min-width:180px}.board-toolbar .button{padding:8px 10px}.board-body{font-size:15px}.hero h1{font-size:clamp(28px,7.5vw,36px);line-height:1.32}.hero .hero-label{font-size:14px;margin-bottom:12px}}
 </style>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
@@ -66,8 +65,8 @@ header{position:sticky;top:0;z-index:10}.wrap.section{scroll-margin-top:100px}.n
   <section class="hero wrap" id="heroSection">
     <div class="hero-inner">
       <div class="hero-copy">
-        <h1>담산패밀리의 공간</h1>
-        <p class="hero-quote">사랑하는 가족과 낭비한 시간 더 낭비 할 시간을 찾는중</p>
+        <p class="eyebrow hero-label">담산패밀리의 공간</p>
+        <h1>투닥투닥 알콩달콩<br>행복찾아 인생여행중~</h1>
         <div class="hero-actions">
           <button type="button" class="button" id="heroJoin">함께하기</button>
           <a class="button ghost" href="#family">가족 공간 둘러보기</a>
@@ -184,7 +183,7 @@ header{position:sticky;top:0;z-index:10}.wrap.section{scroll-margin-top:100px}.n
     <div class="privacy"><span aria-hidden="true">ⓘ</span><div><strong>회원 안내</strong><p>누구나 가입을 신청할 수 있습니다. 이름과 이메일은 회원 확인 및 가입 승인 목적으로 사용되며, 이메일 인증과 관리자 승인 이후 회원 공간을 이용할 수 있습니다.</p></div></div>
   </div>
 </main>
-<footer><div class="wrap footer-inner"><span class="footer-logo">DamsanFam.</span><span>우리 가족의 이야기 · © <span id="year">2026</span> DamsanFam · v3.2</span></div></footer>
+<footer><div class="wrap footer-inner"><span class="footer-logo">DamsanFam.</span><span>우리 가족의 이야기 · © <span id="year">2026</span> DamsanFam · v3.2.1</span></div></footer>
 
 <dialog id="authDialog" aria-labelledby="authTitle">
   <div class="dialog-body">
