@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Damsanfam | 우리 가족 이야기</title>
+<meta name="description" content="우리 가족의 소중한 일상과 여행, 추억을 기록하는 공간입니다.">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  background: #f8f7f4;
+  color: #292929;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 24px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #a17b55;
+}
+
+.login {
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: #292929;
+  color: white;
+}
+
+.hero {
+  min-height: 530px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #e9e2d7, #f8f5ef);
+}
+
+.hero small {
+  letter-spacing: 4px;
+  color: #967c60;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  line-height: 1.9;
+}
+
+.hero button {
+  margin-top: 32px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 30px;
+  background: #302e2b;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #888;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 40px 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.card .emoji {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.notice {
+  background: #ede9e2;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.notice p {
+  color: #777;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #292929;
+  color: #aaa;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  header {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DAMSANFAM.</div>
+  <nav>
+    <a href="#home">홈</a>
+    <a href="#family">우리 가족</a>
+    <a href="#memory">가족 이야기</a>
+    <a href="#contact">안내</a>
+    <a href="#contact" class="login">로그인 / 회원가입</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <small>OUR FAMILY STORY</small>
+  <h1>우리 가족의<br>소중한 순간들</h1>
+  <p>
+    함께 웃고, 함께 여행하고,<br>
+    함께 만들어 가는 우리의 이야기.
+  </p>
+  <button onclick="document.getElementById('family').scrollIntoView({behavior:'smooth'})">
+    우리 가족 만나기 →
+  </button>
+</div>
+
+<section id="family">
+  <h2>Our Family</h2>
+  <p class="subtitle">우리 가족만의 특별한 공간</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">📸</div>
+      <h3>Family Album</h3>
+      <p>함께한 순간들을<br>사진으로 기록합니다.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">✈️</div>
+      <h3>Family Travel</h3>
+      <p>가족과 함께 떠난<br>소중한 여행 이야기.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">❤️</div>
+      <h3>Our Memories</h3>
+      <p>오래도록 간직하고 싶은<br>우리의 추억들.</p>
+    </div>
+  </div>
+</section>
+
+<div class="notice" id="memory">
+  <h2>Every Moment Matters</h2>
+  <p>
+    평범한 하루도 우리 가족에게는 특별한 추억입니다.<br>
+    이곳에서 함께 기록하고 나누어 보세요.
+  </p>
+</div>
+
+<section id="contact">
+  <h2>Welcome to Damsanfam</h2>
+  <p class="subtitle">
+    누구나 가입 신청할 수 있으며<br>
+    관리자의 승인 후 회원 전용 공간을 이용할 수 있습니다.
+  </p>
+</section>
+</main>
+
+<footer>
+  © 2026 DAMSANFAM. All Rights Reserved.
+</footer>
+
+</body>
+</html>
