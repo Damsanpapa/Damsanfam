@@ -1,259 +1,413 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Damsanfam | 우리 가족 이야기</title>
-<meta name="description" content="우리 가족의 소중한 일상과 여행, 추억을 기록하는 공간입니다.">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DamsanFam, 함께한 일상과 추억을 기록하는 가족 홈페이지">
+<meta name="referrer" content="no-referrer">
+<title>DamsanFam | 함께 쌓아가는 우리의 이야기</title>
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: "Noto Sans KR", sans-serif;
-  background: #f8f7f4;
-  color: #292929;
-}
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 8%;
-  background: white;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: -1px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #555;
-  margin-left: 24px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #a17b55;
-}
-
-.login {
-  padding: 10px 20px;
-  border-radius: 25px;
-  background: #292929;
-  color: white;
-}
-
-.hero {
-  min-height: 530px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 50px 20px;
-  background: linear-gradient(135deg, #e9e2d7, #f8f5ef);
-}
-
-.hero small {
-  letter-spacing: 4px;
-  color: #967c60;
-  margin-bottom: 22px;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.3;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  color: #666;
-  line-height: 1.9;
-}
-
-.hero button {
-  margin-top: 32px;
-  padding: 14px 32px;
-  border: none;
-  border-radius: 30px;
-  background: #302e2b;
-  color: white;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-section {
-  padding: 75px 8%;
-  text-align: center;
-}
-
-section h2 {
-  font-size: 30px;
-  margin-bottom: 15px;
-}
-
-.subtitle {
-  color: #888;
-  margin-bottom: 40px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  padding: 40px 20px;
-  border-radius: 16px;
-  box-shadow: 0 5px 20px #00000008;
-}
-
-.card .emoji {
-  font-size: 42px;
-  margin-bottom: 20px;
-}
-
-.card h3 {
-  margin-bottom: 12px;
-}
-
-.card p {
-  color: #888;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.notice {
-  background: #ede9e2;
-  padding: 55px 20px;
-  text-align: center;
-}
-
-.notice p {
-  color: #777;
-  margin-top: 15px;
-  line-height: 1.8;
-}
-
-footer {
-  padding: 30px;
-  text-align: center;
-  background: #292929;
-  color: #aaa;
-  font-size: 13px;
-}
-
-@media (max-width: 700px) {
-  header {
-    padding: 18px 5%;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  nav {
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  nav a {
-    margin: 0;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 55px 6%;
-  }
-}
+:root{--paper:#f7f5ef;--ink:#24362e;--green:#385a49;--green2:#e5ece3;--muted:#68756c;--line:#dcded4;--white:#fff;--warm:#e8d9c5;--danger:#a63831;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.65}button,input{font:inherit}button{cursor:pointer;border:0}button:disabled{cursor:not-allowed;opacity:.48}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #779782;outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--paper);border-bottom:1px solid var(--line)}.top{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{display:inline-flex;gap:10px;align-items:center;font-weight:850;letter-spacing:-.7px;font-size:25px}.mark{display:grid;place-items:center;width:36px;height:36px;background:var(--green);color:white;border-radius:50% 50% 15% 50%;font-family:Georgia,serif;font-size:24px}.nav,.account{display:flex;align-items:center;gap:20px}.nav a{font-size:14px;font-weight:650;color:var(--muted)}.nav a:hover{color:var(--green)}.button{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:9px;background:var(--green);color:white;padding:11px 18px;font-size:14px;font-weight:700;min-height:43px;white-space:nowrap}.button:hover:not(:disabled){background:#294637}.button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}.button.ghost:hover:not(:disabled){background:var(--green2)}.button.danger{background:#f9e9e7;color:var(--danger)}.button.danger:hover:not(:disabled){background:#f2d6d3}.button.small{font-size:13px;min-height:35px;padding:7px 11px}.account{gap:8px}.account-name{font-size:13px;color:var(--muted);max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero{padding:64px 0 48px}.hero-inner{display:grid;grid-template-columns:1.16fr .84fr;min-height:415px;background:#e9ede4;border:1px solid #dce4d9;overflow:hidden;border-radius:26px}.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:54px 56px}.eyebrow{font-size:12px;color:#567160;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:0 0 20px}.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.22;letter-spacing:-.066em;margin:0 0 24px;word-break:keep-all}.hero p:not(.eyebrow){font-size:16px;color:#5a6a60;max-width:410px;margin:0 0 26px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.hero-art{position:relative;min-height:345px;overflow:hidden;background:linear-gradient(145deg,#cbdacc,#e7e7d7 65%,#e1d1b9)}.hero-art::before{content:"";position:absolute;width:70%;height:85%;top:17%;left:15%;background:#f7f5ed;border-radius:150px 150px 8px 8px;transform:rotate(-8deg);box-shadow:0 22px 55px #344b3830}.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 45%,#fff2 45%,#fff4 48%,transparent 48%);pointer-events:none}.art-card{position:absolute;inset:15% 13% 15% 13%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);text-align:center}.art-line{width:42px;height:1px;background:#a0ac9a;margin:14px auto}.art-word{font:italic clamp(36px,4vw,64px)/1.1 Georgia,serif;color:#3c5f49;letter-spacing:-.06em}.art-sub{font-size:11px;letter-spacing:.14em;color:#708072;text-transform:uppercase}.art-motif{width:78px;height:55px;position:relative;margin:0 0 18px}.art-motif span{display:block;position:absolute;width:26px;height:26px;background:#8da994;border-radius:50%;box-shadow:0 30px 0 -4px #c8a98a;top:2px}.art-motif span:nth-child(1){left:0;transform:scale(.9)}.art-motif span:nth-child(2){left:26px;top:0}.art-motif span:nth-child(3){left:52px;transform:scale(.75)}
+.section{padding:26px 0 54px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}.section h2{font-size:29px;letter-spacing:-.045em;margin:0}.section-heading p{margin:5px 0 0;color:var(--muted);font-size:14px}.section-heading .text-link{border:0;background:none;color:var(--green);font-weight:700;font-size:14px;padding:6px 0}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.feature{display:flex;min-height:174px;flex-direction:column;align-items:flex-start;text-align:left;padding:24px 20px;border:1px solid var(--line);border-radius:var(--radius);background:#fcfbf8;color:var(--ink);transition:transform .15s,background .15s}.feature:hover{transform:translateY(-3px);background:#fff}.feature-number{color:#64786b;font-size:24px;line-height:1;margin-bottom:17px}.feature h3{margin:0;font-size:18px;letter-spacing:-.035em}.feature p{margin:6px 0 14px;color:var(--muted);font-size:13px}.feature small{margin-top:auto;font-size:12px;color:#526958;font-weight:700}
+.panel{background:#fff;border:1px solid var(--line);padding:24px;border-radius:var(--radius);margin-bottom:20px}.panel p{margin:8px 0;color:var(--muted)}.panel h2,.panel h3{margin:0 0 8px;letter-spacing:-.04em}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.pill{display:inline-flex;align-items:center;font-size:12px;padding:4px 9px;border-radius:999px;font-weight:700;background:var(--green2);color:#386248}.pill.pending{background:#fff0d5;color:#925f20}.pill.rejected{background:#f8e9e7;color:#a03a32}.pill.unverified{background:#f0ede6;color:#77634a}.pill.admin{background:#e4e9f2;color:#425c81}.notice{border-left:4px solid #789581;background:#f0f4ed;padding:13px 17px;border-radius:7px;color:var(--ink);font-size:14px}.notice.error{background:#fbece9;border-color:var(--danger);color:var(--danger)}.notice.success{background:#e9f3e9;border-color:var(--green);color:var(--green)}.global-notice{margin:17px auto 0}.notice:empty{display:none!important}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{background:var(--paper);padding:17px 18px;border-radius:12px}.stat strong{display:block;font-size:27px;line-height:1.3}.stat small{color:var(--muted);font-size:13px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:790px;text-align:left}th,td{padding:13px 14px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:middle}th{background:var(--paper);color:var(--muted);font-size:12px}tr:last-child td{border-bottom:0}.member-name{font-weight:750;font-size:14px}.member-email{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.member-heading{margin:0 0 12px}.privacy{display:flex;gap:12px;align-items:flex-start;padding:21px 23px;background:#efeae0;border-radius:var(--radius);color:#695f4f;font-size:13px}.privacy strong{color:var(--ink);font-size:14px}.privacy p{margin:3px 0 0}footer{padding:22px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.footer-logo{font-weight:800;color:var(--ink)}
+dialog{box-sizing:border-box;border:0;border-radius:20px;padding:0;max-height:90vh;width:min(450px,92vw);max-width:none;background:#fff;color:var(--ink);box-shadow:0 24px 70px #15261d40}dialog::backdrop{background:#24362e88}.dialog-body{padding:28px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px}.dialog-top h2{margin:0;font-size:24px;letter-spacing:-.04em}.close-button{border:0;background:#f2f3ef;border-radius:50%;width:38px;height:38px;font-size:25px;color:var(--muted)}.tabs{display:flex;background:var(--paper);padding:4px;border-radius:9px;margin:20px 0}.tabs button{flex:1;text-align:center;background:transparent;color:var(--muted);padding:9px;border-radius:6px;font-weight:700;font-size:14px}.tabs button[aria-selected=true]{background:white;color:var(--green);box-shadow:0 1px 6px #24362e13}label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.field{margin:13px 0}input{display:block;width:100%;min-height:46px;border-radius:9px;border:1px solid var(--line);padding:9px 12px;font-size:15px;background:#fff;color:var(--ink)}.form-note{color:var(--muted);font-size:12px;margin:9px 0 15px}.full{width:100%}.auth-msg{margin:14px 0 0}
+@media(max-width:860px){.top{flex-wrap:wrap;padding:15px 0;min-height:auto}.nav{order:3;width:100%;justify-content:center;border-top:1px solid var(--line);padding-top:10px;gap:22px}.hero{padding-top:30px}.hero-copy{padding:36px}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:570px){.wrap{width:92%}.logo{font-size:21px}.mark{width:30px;height:30px;font-size:20px}.account .button{padding:8px 10px;font-size:12px;min-height:36px}.account-name{display:none}.top{gap:10px}.nav{gap:17px;justify-content:flex-start;overflow:auto;white-space:nowrap}.nav a{font-size:12px}.hero{padding:22px 0 32px}.hero-inner{grid-template-columns:1fr}.hero-copy{padding:34px 25px}.hero-art{min-height:225px}.art-card{inset:10% 13%}.hero h1{font-size:39px;letter-spacing:-.055em}.hero p:not(.eyebrow){font-size:14px}.eyebrow{margin-bottom:13px}.section{padding:18px 0 36px}.section h2{font-size:24px}.section-heading{align-items:start}.section-heading p{font-size:12px}.features{gap:9px}.feature{padding:19px 14px;min-height:160px}.feature h3{font-size:16px}.feature p{font-size:12px}.panel{padding:18px}.stats{gap:7px}.stat{padding:12px 9px}.stat strong{font-size:23px}.dialog-body{padding:22px}.privacy{padding:15px}.section-heading .text-link{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature{transition:none}}
 </style>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">DAMSANFAM.</div>
-  <nav>
-    <a href="#home">홈</a>
-    <a href="#family">우리 가족</a>
-    <a href="#memory">가족 이야기</a>
-    <a href="#contact">안내</a>
-    <a href="#contact" class="login">로그인 / 회원가입</a>
-  </nav>
-</header>
-
-<main>
-<div class="hero" id="home">
-  <small>OUR FAMILY STORY</small>
-  <h1>우리 가족의<br>소중한 순간들</h1>
-  <p>
-    함께 웃고, 함께 여행하고,<br>
-    함께 만들어 가는 우리의 이야기.
-  </p>
-  <button onclick="document.getElementById('family').scrollIntoView({behavior:'smooth'})">
-    우리 가족 만나기 →
-  </button>
-</div>
-
-<section id="family">
-  <h2>Our Family</h2>
-  <p class="subtitle">우리 가족만의 특별한 공간</p>
-
-  <div class="cards">
-    <div class="card">
-      <div class="emoji">📸</div>
-      <h3>Family Album</h3>
-      <p>함께한 순간들을<br>사진으로 기록합니다.</p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">✈️</div>
-      <h3>Family Travel</h3>
-      <p>가족과 함께 떠난<br>소중한 여행 이야기.</p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">❤️</div>
-      <h3>Our Memories</h3>
-      <p>오래도록 간직하고 싶은<br>우리의 추억들.</p>
+  <div class="wrap top">
+    <a class="logo" href="#home" aria-label="DamsanFam 홈"><span class="mark" aria-hidden="true">D</span>DamsanFam</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#home">홈</a><a href="#family">우리 가족</a><a href="#family" data-area="앨범">가족 앨범</a><a href="#family" data-area="여행">여행</a><a href="#family" data-area="일정">일정</a><a href="#family" data-area="추억">추억</a>
+      <a id="adminNav" href="#adminPanel" hidden>관리자</a>
+    </nav>
+    <div class="account">
+      <span class="account-name" id="accountName" hidden></span>
+      <button class="button ghost" id="loginBtn" type="button">로그인</button>
+      <button class="button" id="signupBtn" type="button">회원가입</button>
+      <button class="button ghost" id="logoutBtn" type="button" hidden>로그아웃</button>
     </div>
   </div>
-</section>
+</header>
+<main id="home">
+  <div id="globalMessage" class="wrap global-notice notice" role="status" aria-live="polite" hidden></div>
+  <section class="hero wrap">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">DAMSANFAM · OUR FAMILY STORY</p>
+        <h1>함께라서 더 소중한<br>우리의 모든 순간</h1>
+        <p>하루하루 쌓이는 일상과 여행의 기억. 우리 곁의 특별한 이야기들을 한곳에 모아 오래도록 간직합니다.</p>
+        <div class="hero-actions">
+          <button type="button" class="button" id="heroJoin">함께하기</button>
+          <a class="button ghost" href="#family">가족 공간 둘러보기</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card"><div class="art-motif"><span></span><span></span><span></span></div><div class="art-word">Together.</div><div class="art-line"></div><div class="art-sub">Little moments, lasting memories</div></div>
+      </div>
+    </div>
+  </section>
 
-<div class="notice" id="memory">
-  <h2>Every Moment Matters</h2>
-  <p>
-    평범한 하루도 우리 가족에게는 특별한 추억입니다.<br>
-    이곳에서 함께 기록하고 나누어 보세요.
-  </p>
-</div>
+  <section class="wrap section" id="accountSection" hidden>
+    <div class="panel">
+      <div class="panel-head"><h2 id="accountTitle">회원 상태</h2><span id="accountStatus" class="pill"></span></div>
+      <p id="accountDetail"></p>
+      <button type="button" class="button ghost small" id="refreshProfile">상태 새로고침</button>
+    </div>
+  </section>
 
-<section id="contact">
-  <h2>Welcome to Damsanfam</h2>
-  <p class="subtitle">
-    누구나 가입 신청할 수 있으며<br>
-    관리자의 승인 후 회원 전용 공간을 이용할 수 있습니다.
-  </p>
-</section>
+  <section class="wrap section" id="family">
+    <div class="section-heading"><div><h2>우리 가족의 공간</h2><p>아래 공간은 관리자 승인을 받은 회원에게 열립니다.</p></div></div>
+    <div class="features">
+      <button type="button" class="feature" data-area="앨범"><span class="feature-number" aria-hidden="true">▧</span><h3>가족 앨범</h3><p>사진으로 남기는 일상의 순간</p><small class="feature-state">회원 전용</small></button>
+      <button type="button" class="feature" data-area="여행"><span class="feature-number" aria-hidden="true">✈</span><h3>가족 여행</h3><p>함께 떠난 곳, 기억하고 싶은 풍경</p><small class="feature-state">회원 전용</small></button>
+      <button type="button" class="feature" data-area="일정"><span class="feature-number" aria-hidden="true">▦</span><h3>가족 일정</h3><p>생일과 기념일, 다가오는 약속</p><small class="feature-state">회원 전용</small></button>
+      <button type="button" class="feature" data-area="추억"><span class="feature-number" aria-hidden="true">♡</span><h3>추억 기록</h3><p>오래도록 남기고 싶은 이야기</p><small class="feature-state">회원 전용</small></button>
+    </div>
+    <div id="memberSpace" class="panel" style="margin-top:16px" hidden>
+      <div class="panel-head"><h3 id="areaTitle">회원 전용 공간</h3><span class="pill">승인 회원</span></div>
+      <p>이 메뉴의 실제 사진 및 기록 기능은 다음 제작 단계에서 연결됩니다. 현재 저장된 가족 자료는 없습니다.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="adminPanel" hidden>
+    <div class="section-heading"><div><h2>회원 관리</h2><p>이메일 인증을 완료한 신청자를 승인하거나 거절할 수 있습니다.</p></div><button type="button" class="button ghost small" id="refreshMembers">목록 새로고침</button></div>
+    <div class="panel">
+      <div class="stats">
+        <div class="stat"><strong id="totalCount">—</strong><small>일반 회원</small></div>
+        <div class="stat"><strong id="pendingCount">—</strong><small>승인 대기</small></div>
+        <div class="stat"><strong id="approvedCount">—</strong><small>승인 완료</small></div>
+      </div>
+      <div id="adminMessage" class="notice" role="status" aria-live="polite" hidden></div>
+      <p id="noMembers" hidden>아직 등록된 회원이 없습니다.</p>
+      <div class="table-wrap" id="membersTable" hidden>
+        <table><thead><tr><th>회원</th><th>가입일</th><th>이메일 인증</th><th>가입 상태</th><th>관리</th></tr></thead><tbody id="memberRows"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap section">
+    <div class="privacy"><span aria-hidden="true">ⓘ</span><div><strong>회원 안내</strong><p>누구나 가입을 신청할 수 있습니다. 이름과 이메일은 회원 확인 및 가입 승인 목적으로 사용되며, 이메일 인증과 관리자 승인 이후 회원 공간을 이용할 수 있습니다.</p></div></div>
+  </div>
 </main>
+<footer><div class="wrap footer-inner"><span class="footer-logo">DamsanFam.</span><span>우리 가족의 이야기 · © <span id="year">2026</span> DamsanFam</span></div></footer>
 
-<footer>
-  © 2026 DAMSANFAM. All Rights Reserved.
-</footer>
+<dialog id="authDialog" aria-labelledby="authTitle">
+  <div class="dialog-body">
+    <div class="dialog-top"><h2 id="authTitle">DamsanFam 계정</h2><button class="close-button" type="button" id="closeDialog" aria-label="닫기">×</button></div>
+    <div class="tabs" aria-label="계정 메뉴">
+      <button type="button" id="loginTab" aria-selected="true">로그인</button><button type="button" id="signupTab" aria-selected="false">회원가입</button>
+    </div>
+    <form id="loginForm">
+      <div class="field"><label for="loginEmail">이메일</label><input id="loginEmail" type="email" name="email" autocomplete="email" required></div>
+      <div class="field"><label for="loginPassword">비밀번호</label><input id="loginPassword" type="password" name="password" autocomplete="current-password" required></div>
+      <button class="button full" type="submit">로그인</button>
+    </form>
+    <form id="signupForm" hidden>
+      <div class="field"><label for="signupName">이름</label><input id="signupName" name="name" autocomplete="name" required maxlength="60"></div>
+      <div class="field"><label for="signupEmail">이메일</label><input id="signupEmail" type="email" name="email" autocomplete="email" required></div>
+      <div class="field"><label for="signupPassword">비밀번호</label><input id="signupPassword" type="password" name="password" autocomplete="new-password" minlength="8" required></div>
+      <p class="form-note">8자 이상 사용해 주세요. 이메일 인증 후 관리자 승인이 필요합니다.</p>
+      <button class="button full" type="submit">가입 신청하기</button>
+    </form>
+    <div id="authMessage" class="auth-msg notice" role="status" aria-live="polite" hidden></div>
+  </div>
+</dialog>
 
+<script>
+'use strict';
+window.addEventListener('DOMContentLoaded', () => {
+  // 공개 브라우저 키만 사용합니다. service_role / secret 키를 입력하지 마세요.
+  const SUPABASE_URL = 'https://uzzhnttmtpznhlbaxnkz.supabase.co';
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_7bTm2HUHtJGecKkeeKeFoA_WVGwDhQ0';
+  const el = id => document.getElementById(id);
+  const dialog = el('authDialog');
+  const statusNames = {pending:'승인 대기', approved:'승인 완료', rejected:'가입 거절'};
+  let client, activeUser = null, activeProfile = null, authReady = false, profileVersion = 0, rosterVersion = 0;
+  let profileBusy = false, rosterBusy = false, authBusy = false;
+  const isApproved = () => activeProfile?.status === 'approved' && Boolean(activeUser?.email_confirmed_at);
+  const isAdmin = () => isApproved() && activeProfile?.role === 'admin';
+  const show = (id, visible) => { el(id).hidden = !visible; };
+  function message(id, text, kind='') {
+    const node = el(id); node.textContent = text; node.className = (id === 'globalMessage' ? 'wrap global-notice ' : id === 'authMessage' ? 'auth-msg ' : '') + 'notice' + (kind ? ' ' + kind : '');
+    node.hidden = !text;
+  }
+  function describeError(err) {
+    const value = (err?.message || '').toLowerCase();
+    const code = err?.code || '';
+    if (code === 'invalid_credentials' || value.includes('invalid login credentials')) return '이메일 또는 비밀번호를 확인해 주세요.';
+    if (code === 'email_not_confirmed' || value.includes('email not confirmed')) return '이메일 인증을 먼저 완료해 주세요.';
+    if (code === 'over_email_send_rate_limit' || value.includes('rate limit')) return '요청이 너무 많습니다. 잠시 후 다시 시도해 주세요.';
+    if (value.includes('email address not authorized') || value.includes('sending confirmation email')) return '이메일 발송 설정이 아직 완료되지 않았거나 발송에 실패했습니다. 관리자에게 문의해 주세요.';
+    if (code === 'user_already_exists' || value.includes('already registered')) return '이미 등록된 계정이라면 로그인해 주세요.';
+    if (code === 'weak_password') return '더 강한 비밀번호를 설정해 주세요.';
+    if (value.includes('failed to fetch') || value.includes('network')) return '서버에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요.';
+    if (code === '42501') return '이 작업을 수행할 권한이 없습니다.';
+    if (code === 'PGRST202' || code === 'PGRST205') return '회원관리 데이터베이스 설정을 확인해 주세요.';
+    if (value.includes('member not found or email not confirmed')) return '대상 회원이 없거나 이메일 인증이 완료되지 않았습니다.';
+    return '요청을 처리하지 못했습니다. 잠시 후 다시 시도하거나 관리자에게 문의해 주세요.';
+  }
+  function openAuth(mode) {
+    if (!authReady) {message('globalMessage','인증 시스템을 연결하는 중이거나 연결할 수 없습니다. 잠시 후 다시 시도해 주세요.','error');return;}
+    switchAuth(mode);
+    if (!dialog.open) dialog.showModal();
+  }
+  function switchAuth(mode) {
+    const login = mode === 'login';
+    show('loginForm',login); show('signupForm',!login);
+    el('loginTab').setAttribute('aria-selected',String(login));
+    el('signupTab').setAttribute('aria-selected',String(!login));
+    message('authMessage','');
+  }
+  function authLock(locked) {
+    authBusy = locked;
+    dialog.querySelectorAll('form button, .tabs button').forEach(button => button.disabled = locked);
+  }
+  function wipeRoster() {
+    ++rosterVersion;
+    rosterBusy = false;
+    el('memberRows').replaceChildren();
+    for (const id of ['totalCount','pendingCount','approvedCount']) el(id).textContent = '—';
+    show('membersTable',false); show('noMembers',false);
+    message('adminMessage','');
+    el('refreshMembers').disabled = false;
+  }
+  function renderAccount() {
+    const logged = !!activeUser;
+    show('loginBtn',!logged); show('signupBtn',!logged); show('heroJoin',!logged);
+    show('logoutBtn',logged); show('accountName',logged);
+    show('accountSection',logged);
+    el('accountName').textContent = activeProfile?.full_name || activeUser?.email || '';
+    const approved = isApproved(), admin = isAdmin();
+    show('adminNav',admin); show('adminPanel',admin);
+    if (!admin) wipeRoster();
+    if (!approved) show('memberSpace',false);
+    document.querySelectorAll('.feature-state').forEach(node => node.textContent = approved ? '공간 열기' : '회원 전용');
+    if (!logged) return;
+    let title, detail, label, css='';
+    if (profileBusy) {title='회원정보 확인 중';detail='잠시만 기다려 주세요.';label='확인 중';css='pending';}
+    else if (!activeProfile) {title='회원정보 확인 필요';detail='가입 정보 또는 연결 상태를 확인한 후 새로고침해 주세요.';label='확인 필요';css='pending';}
+    else if (!activeUser.email_confirmed_at) {title='이메일 인증이 필요합니다';detail='이메일의 인증 링크를 통해 본인 인증을 완료해 주세요.';label='미인증';css='unverified';}
+    else if (admin) {title=(activeProfile.full_name || '관리자')+'님, 환영합니다';detail='아래 회원 관리 메뉴에서 가입 요청을 관리하세요.';label='관리자';css='admin';}
+    else if (approved) {title=(activeProfile.full_name || '회원')+'님, 환영합니다';detail='가입 승인이 완료되었습니다. 가족 공간을 이용할 수 있습니다.';label='승인 완료';}
+    else if (activeProfile.status === 'rejected') {title='가입이 거절되었습니다';detail='회원 전용 공간에 접근할 수 없습니다. 필요한 경우 관리자에게 문의해 주세요.';label='가입 거절';css='rejected';}
+    else {title='가입 승인 대기 중입니다';detail='이메일 인증이 완료되었습니다. 관리자 승인 이후 회원 공간을 이용할 수 있습니다.';label='승인 대기';css='pending';}
+    el('accountTitle').textContent=title; el('accountDetail').textContent=detail;
+    el('accountStatus').textContent=label; el('accountStatus').className='pill '+css;
+    el('refreshProfile').disabled=profileBusy;
+  }
+  async function reconcile(session) {
+    const current = ++profileVersion;
+    activeUser = session?.user || null; activeProfile = null;
+    profileBusy = !!activeUser;
+    renderAccount();
+    if (!activeUser) {profileBusy=false;return;}
+    try {
+      const {data,error} = await client.from('profiles')
+        .select('id, full_name, role, status').eq('id', activeUser.id).maybeSingle();
+      if (current !== profileVersion) return;
+      if (error) throw error;
+      activeProfile = data;
+      if (!data) message('globalMessage','회원정보를 찾을 수 없습니다. 관리자에게 문의해 주세요.','error');
+      else message('globalMessage','');
+    } catch (err) {
+      if (current === profileVersion) message('globalMessage',describeError(err),'error');
+    } finally {
+      if (current === profileVersion) {
+        profileBusy=false; renderAccount();
+        if (isAdmin()) loadMembers();
+      }
+    }
+  }
+  async function refreshAccount() {
+    if (!client || profileBusy) return;
+    try {
+      const {data,error} = await client.auth.getSession();
+      if (error) throw error;
+      await reconcile(data.session);
+    } catch(err) {
+      ++profileVersion; activeProfile=null; profileBusy=false; renderAccount();
+      message('globalMessage',describeError(err),'error');
+    }
+  }
+  function node(tag, value, className) {
+    const n=document.createElement(tag);
+    if (className) n.className=className;
+    if (value !== undefined) n.textContent=value;
+    return n;
+  }
+  function makeAction(label, callback, css='ghost', disabled=false) {
+    const button=node('button',label,'button small '+css);
+    button.type='button';button.disabled=disabled;
+    button.addEventListener('click',callback);
+    return button;
+  }
+  function dateText(value) {
+    const date=new Date(value);
+    return Number.isNaN(date.valueOf()) ? '—' : new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeZone:'Asia/Seoul'}).format(date);
+  }
+  function renderMembers(rows) {
+    const memberList=rows.filter(row=>row.role==='member');
+    el('totalCount').textContent=memberList.length;
+    el('pendingCount').textContent=memberList.filter(row=>row.status==='pending').length;
+    el('approvedCount').textContent=memberList.filter(row=>row.status==='approved').length;
+    const body=el('memberRows'); body.replaceChildren();
+    memberList.forEach(row=>{
+      const tr=node('tr'), identity=node('td');
+      identity.append(node('div',row.full_name || '(이름 없음)','member-name'),node('div',row.email || '—','member-email'));
+      const date=node('td',dateText(row.created_at)), verified=node('td'), status=node('td'), actions=node('td'), actionRow=node('div',undefined,'member-actions');
+      verified.append(node('span',row.email_verified?'인증 완료':'미인증','pill '+(row.email_verified?'':'unverified')));
+      status.append(node('span',statusNames[row.status] || '알 수 없음','pill '+row.status));
+      if (row.status !== 'approved') actionRow.append(makeAction('승인',()=>changeStatus(row,'approved'),'primary',!row.email_verified));
+      if (row.status !== 'rejected') actionRow.append(makeAction(row.status==='approved'?'승인 취소':'거절',()=>changeStatus(row,'rejected'),'danger'));
+      if (row.status === 'rejected') actionRow.append(makeAction('대기로 변경',()=>changeStatus(row,'pending')));
+      actions.append(actionRow);
+      tr.append(identity,date,verified,status,actions); body.append(tr);
+    });
+    show('membersTable',memberList.length>0); show('noMembers',memberList.length===0);
+  }
+  async function loadMembers() {
+    if (!isAdmin() || rosterBusy) return;
+    const current=++rosterVersion;
+    rosterBusy=true;el('refreshMembers').disabled=true;
+    message('adminMessage','회원 목록을 불러오는 중입니다.');
+    try {
+      const {data,error}=await client.rpc('admin_list_members');
+      if (current!==rosterVersion || !isAdmin()) return;
+      if (error) throw error;
+      renderMembers(data || []);message('adminMessage','');
+    } catch(err) {
+      if (current===rosterVersion && isAdmin()) {
+        el('memberRows').replaceChildren();
+        for (const id of ['totalCount','pendingCount','approvedCount']) el(id).textContent='—';
+        show('membersTable',false);show('noMembers',false);
+        message('adminMessage',describeError(err),'error');
+      }
+    } finally {
+      if (current===rosterVersion) {rosterBusy=false;el('refreshMembers').disabled=false;}
+    }
+  }
+  async function changeStatus(row,status) {
+    if (!isAdmin() || rosterBusy) return;
+    const action = status==='approved'?'가입 승인':status==='rejected'?'가입 거절 또는 승인 취소':'승인 대기로 변경';
+    if (!window.confirm((row.full_name || '해당 회원')+'님을 '+action+'하시겠습니까?')) return;
+    const current=rosterVersion;
+    rosterBusy=true;el('refreshMembers').disabled=true;
+    el('memberRows').querySelectorAll('button').forEach(b=>b.disabled=true);
+    message('adminMessage','처리 중입니다.');
+    try {
+      const {error}=await client.rpc('admin_set_member_status',{p_member_id:row.member_id,p_status:status});
+      if (current!==rosterVersion || !isAdmin()) return;
+      if (error) throw error;
+      rosterBusy=false;
+      await loadMembers();
+      if (isAdmin() && !el('adminMessage').classList.contains('error')) message('adminMessage','회원 상태를 변경했습니다.','success');
+    } catch(err) {
+      if (current===rosterVersion && isAdmin()) {
+        rosterBusy=false;
+        await loadMembers();
+        if (isAdmin()) message('adminMessage',describeError(err),'error');
+      }
+    } finally {
+      if (current===rosterVersion) {rosterBusy=false;el('refreshMembers').disabled=false;}
+    }
+  }
+  function openArea(event) {
+    event.preventDefault();
+    const area=event.currentTarget.dataset.area;
+    if (!activeUser) {openAuth('login');return;}
+    if (!isApproved()) {
+      el('accountSection').scrollIntoView({behavior:'smooth',block:'start'});
+      return;
+    }
+    el('areaTitle').textContent='가족 '+area;
+    show('memberSpace',true);
+    el('memberSpace').scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  el('year').textContent=new Date().getFullYear();
+  el('loginBtn').addEventListener('click',()=>openAuth('login'));
+  el('signupBtn').addEventListener('click',()=>openAuth('signup'));
+  el('heroJoin').addEventListener('click',()=>openAuth('signup'));
+  el('closeDialog').addEventListener('click',()=>{if(!authBusy)dialog.close();});
+  dialog.addEventListener('cancel',event=>{if(authBusy)event.preventDefault();});
+  el('loginTab').addEventListener('click',()=>switchAuth('login'));
+  el('signupTab').addEventListener('click',()=>switchAuth('signup'));
+  el('refreshProfile').addEventListener('click',refreshAccount);
+  el('refreshMembers').addEventListener('click',loadMembers);
+  document.querySelectorAll('[data-area]').forEach(item=>item.addEventListener('click',openArea));
+  el('loginForm').addEventListener('submit',async event=>{
+    event.preventDefault();
+    if (!client || authBusy) return;
+    authLock(true);message('authMessage','로그인 중입니다.');
+    try {
+      const {data,error}=await client.auth.signInWithPassword({email:el('loginEmail').value.trim(),password:el('loginPassword').value});
+      if (error) throw error;
+      el('loginForm').reset();dialog.close();
+      await reconcile(data.session);
+      if (activeUser) el('accountSection').scrollIntoView({behavior:'smooth'});
+    } catch(err) {message('authMessage',describeError(err),'error');}
+    finally {authLock(false);}
+  });
+  el('signupForm').addEventListener('submit',async event=>{
+    event.preventDefault();if(!client || authBusy)return;
+    const name=el('signupName').value.trim();
+    if (!name) {message('authMessage','이름을 입력해 주세요.','error');return;}
+    authLock(true);message('authMessage','가입을 신청하는 중입니다.');
+    try {
+      const email=el('signupEmail').value.trim();
+      const redirectTo=window.location.origin+window.location.pathname;
+      const {data,error}=await client.auth.signUp({
+        email,password:el('signupPassword').value,
+        options:{data:{full_name:name},emailRedirectTo:redirectTo}
+      });
+      if (error) throw error;
+      el('signupForm').reset();
+      if (data.session) {
+        dialog.close();await reconcile(data.session);
+        message('globalMessage','가입 신청이 등록되었습니다. 관리자의 승인을 기다려 주세요.','success');
+      } else {
+        switchAuth('login');
+        el('loginEmail').value=email;
+        message('authMessage','가입 신청이 접수되었습니다. 이메일 인증 안내를 확인하신 뒤 로그인해 주세요. 기존 계정이 있다면 로그인할 수 있습니다.','success');
+      }
+    } catch(err) {message('authMessage',describeError(err),'error');}
+    finally {authLock(false);}
+  });
+  el('logoutBtn').addEventListener('click',async ()=>{
+    if(!client)return;
+    const button=el('logoutBtn');button.disabled=true;
+    try {
+      const {error}=await client.auth.signOut({scope:'local'});
+      if(error)throw error;
+      await reconcile(null);
+      message('globalMessage','로그아웃되었습니다.','success');
+    } catch(err) {message('globalMessage',describeError(err),'error');}
+    finally {button.disabled=false;}
+  });
+  try {
+    if (!window.supabase?.createClient) throw new Error('Supabase SDK load failed');
+    client=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+    authReady=true;
+    // 인증 콜백 안에서 Supabase API를 기다리지 않고 별도 이벤트로 처리합니다.
+    client.auth.onAuthStateChange((event,session)=>{
+      setTimeout(()=>{void reconcile(session);},0);
+    });
+    // INITIAL_SESSION 이벤트로 현재 로그인 상태 복원
+    const parameters = new URLSearchParams(window.location.hash.slice(1));
+    if (parameters.has('error') || new URLSearchParams(location.search).has('error')) {
+      message('globalMessage','이메일 인증 링크가 만료되었거나 유효하지 않습니다. 다시 가입 신청하거나 관리자에게 문의해 주세요.','error');
+    }
+  } catch(err) {
+    message('globalMessage','회원 시스템에 연결할 수 없습니다. 인터넷 연결을 확인한 후 새로고침해 주세요.','error');
+  }
+});
+</script>
 </body>
 </html>
